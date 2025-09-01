@@ -1,0 +1,90 @@
+{
+    "name": "PlayerTank",
+    "maps": [
+        {
+            "name": "Move",
+            "id": "ecb61f71-b82d-4cec-a237-fc4fdb153d1d",
+            "actions": [
+                {
+                    "name": "New action",
+                    "type": "Value",
+                    "id": "8eee0d86-eadd-4cc4-8fd4-9ba7de80cef1",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "b9901d1a-58e8-4d04-b555-825829b25490",
+                    "path": "<Gamepad>/leftStick",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "New action",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
+            "name": "Aim",
+            "id": "d22c5883-3280-4ce8-a765-64300f91d90c",
+            "actions": [
+                {
+                    "name": "New action",
+                    "type": "Value",
+                    "id": "d7b924d5-6379-47d0-a43a-6f8b95050edd",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "4cd96190-d3f7-49dc-abcc-d1f1651438d9",
+                    "path": "<Gamepad>/rightStick",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "New action",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
+            "name": "Fire",
+            "id": "f956f024-75aa-4b8e-aad0-ecad934d8753",
+            "actions": [
+                {
+                    "name": "New action",
+                    "type": "Button",
+                    "id": "61ea9db5-59dc-4a44-9a7b-0b4b2b67cb16",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "19ff45ca-a736-448a-b9e1-54381106728e",
+                    "path": "<Gamepad>/rightTrigger",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "New action",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
